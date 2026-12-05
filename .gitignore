@@ -1,0 +1,4 @@
+*.tgz
+.helm/
+values.local.yaml
+.DS_Store
