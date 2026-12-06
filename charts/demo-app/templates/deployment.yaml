@@ -15,6 +15,7 @@ spec:
         {{- include "demo-app.selectorLabels" . | nindent 8 }}
       annotations:
         demo-app/version: {{ .Values.image.tag | quote }}
+        checksum/config: {{ include (print $.Template.BasePath "/configmap.yaml") . | sha256sum }}
     spec:
       securityContext:
         runAsNonRoot: true
