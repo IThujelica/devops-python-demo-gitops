@@ -5,4 +5,4 @@ image:
 replicaCount: 1
 
 config:
-  appVersion: "dev"
+  appVersion: "v2-gitops"
